@@ -69,7 +69,3 @@ SalmnottAppS9/
 │       └── SalmnottAppS9.java
 └── README.md
 ```
-
-## Video Demostrativo
-
-[Enlace al video en Kaltura]
